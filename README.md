@@ -96,4 +96,8 @@ Network security lab focused on segmentation, defensive controls, validation sce
   <a href="mailto:Danah.fawazz@gmail.com">
     <img src="https://img.shields.io/badge/Danah.fawazz%40gmail.com-5B21B6?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
+
+  <a href="https://www.linkedin.com/in/danah10">
+    <img src="https://img.shields.io/badge/LinkedIn-danah10-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
 </p>
