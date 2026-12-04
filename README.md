@@ -51,27 +51,35 @@ Digital forensics investigation & training platform with realistic synthetic cas
 
 <br>
 
-### 02 — [Baseerah AI ↗](https://github.com/danahfawaz/baseerah-ai)
+### 02 — [ATAD (عَتاد) ↗](https://github.com/danahfawaz/ATAD)
+
+Cross-platform CLI toolkit for SOC & DFIR workflows, featuring automated security triage, evidence preservation, multi-source correlation, explainable threat detection, and formal investigation reporting
+
+[![View Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/danahfawaz/ATAD)
+
+<br>
+
+### 03 — [Baseerah AI ↗](https://github.com/danahfawaz/baseerah-ai)
 
 Arabic AI product for women's Islamic questions and rulings, grounded in traceable Quran, Hadith, and Tafsir sources
 
-[![View Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/danahfawaz/baseerah-ai)
+[![View Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/danahfawaz/baseerah-ai)
 
 <br>
 
-### 03 — [Network Threat Detection & Digital Investigation ↗](https://github.com/danahfawaz/network-threat-detection-investigation)
+### 04 — [Network Threat Detection & Digital Investigation ↗](https://github.com/danahfawaz/network-threat-detection-investigation)
 
 PCAP analysis & SOC investigation tool for rule-based threat detection, evidence extraction, explainable risk scoring, and investigation reporting
 
-[![View Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/danahfawaz/network-threat-detection-investigation)
+[![View Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/danahfawaz/network-threat-detection-investigation)
 
 <br>
 
-### 04 — [Defensive Network Security Lab ↗](https://github.com/danahfawaz/defensive-network-security-lab)
+### 05 — [Defensive Network Security Lab ↗](https://github.com/danahfawaz/defensive-network-security-lab)
 
 Network security lab focused on segmentation, defensive controls, validation scenarios, and configuration auditing
 
-[![View Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/danahfawaz/defensive-network-security-lab)
+[![View Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/danahfawaz/defensive-network-security-lab)
 
 <br>
 
